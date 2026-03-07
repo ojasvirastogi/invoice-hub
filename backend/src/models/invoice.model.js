@@ -18,7 +18,7 @@ const invoiceSchema = new mongoose.Schema(
       required: true,
     },
     
-    clientPhone: String,
+    clientPhone: Number,
     companyName: String,
     gstNumber: String,
     clientAddress: String, /* To store billingAddress */
