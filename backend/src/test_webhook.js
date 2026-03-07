@@ -5,7 +5,8 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const secret = process.env.RAZORPAY_KEY_SECRET;
-const WEBHOOK_URL = "http://localhost:5000/api/payment/webhook";
+const WEBHOOK_URL =
+  "https://invoice-hub-nmk1.onrender.com/api/payment/webhook";
 
 // Mock payload for payment.captured
 const payload = {

@@ -13,8 +13,8 @@ const app = express();
 
 // 1. Configure CORS First (So preflight requests don't fail)
 app.use(cors({
-  origin: ["http://localhost:3000", "http://127.0.0.1:3000"],
-  credentials: true
+  origin: ["http://localhost:3000", "http://127.0.0.1:3000", "https://invoice-hub-black.vercel.app"],
+  credentials: true,
 }));
 
 // 2. Body parsers and loggers
